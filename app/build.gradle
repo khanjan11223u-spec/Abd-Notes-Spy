@@ -1,0 +1,23 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+}
+
+android {
+    namespace 'com.abd.notes'
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.abd.notes"
+        minSdk 24
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.firebase:firebase-database:20.3.0'
+    implementation 'androidx.core:core:1.10.1'
+}
